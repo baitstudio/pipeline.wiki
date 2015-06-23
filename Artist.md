@@ -70,7 +70,7 @@ If you choose to version up the work file, please use "File" > "Save New Comp Ve
 
 
 #### Publishing
-When you want to publish your work, either to send off to the render farm or send to your supervisor, you need to use the publishing tool "Pyblish". You can read more about Pyblish at; [www.pyblish.com](http://pyblish.com/)
+When you want to publish your work, either to send off to the render farm, send to your supervisor or saving a first version, you need to use the publishing tool "Pyblish". You can read more about Pyblish at; [www.pyblish.com](http://pyblish.com/)
 
 You can find this in "File" > "Publish". You will initially get presented with the Pyblish UI.
 
