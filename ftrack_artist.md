@@ -1,9 +1,9 @@
 #### Task Board
 Task Board consists of columns and task cards.
 
-![](images/task_board_overview.png)
+[[images/task_board_overview.PNG]]
 
-![](images/task_board_card.png)
+[[images/task_board_card.PNG]]
 
 In you Task Board you are presented with 5 columns; "Available Tasks", "Not Started", "In Progress", "Review" and "Done". You can drag and drop tasks between columns depending on what stage they are at.
 
@@ -44,9 +44,9 @@ When you have reviewed you rendered frames, or just completed a task, you can dr
 To start working on a task, you will need to launch a tool like Nuke or Maya from Ftrack with an action;
 - Select a task, by double-clicking on a task card or selecting the task name.
 - Display available actions, by selecting the "A" button in the top-right corner.
-![](images/action_button.png)
+[[images/action_button.PNG]]
 - Launch a tool, by selecting an action.
-![](images/actions.png)
+[[images/actions.PNG]]
 
 
 ##### Working on a Task
