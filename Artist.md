@@ -61,6 +61,7 @@ There may be a work file that wasn't been published yet, and when the system fin
 
 [[images/newer_work_scene.PNG]]
 
+If there aren't any previously published versions, you will need to publish an initial first version. Please see "Publishing" for guidelines on this.
 
 #### Versioning
 You are not obligated to version up the files. When a task comes back from a supervisor review its status will be "Pending Changes", and the work file will already be versioned up.
