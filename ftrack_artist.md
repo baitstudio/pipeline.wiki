@@ -1,7 +1,7 @@
 #### Task Board
 Task Board consists of columns and task cards.
 
-[[blob/master/images/task_board_overview.png]]
+![](images/task_board_overview.png)
 
 ![](images/task_board_card.png)
 
