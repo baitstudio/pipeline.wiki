@@ -55,11 +55,11 @@ To start working on a task, you will need to launch a tool like Nuke or Maya fro
 When you have launched your tool, in this case Nuke, you always want to check if there are existing versions of the task. Go to "File" > "Open Published Script...", and you'll get presented with the "Open Published Script" dialog.
 Here you select the task, and the latest version.
 
-![](images/open_published_script.png)
+[[images/open_published_script.PNG]]
 
 There may be a work file that wasn't been published yet, and when the system finds this you will be prompted to open this file.
 
-![](images/newer_work_scene.png)
+[[images/newer_work_scene.PNG]]
 
 
 #### Versioning
@@ -73,13 +73,13 @@ When you want to publish your work, either to send off to the render farm or sen
 
 You can find this in "File" > "Publish". You will initially get presented with the Pyblish UI.
 
-![](images/pyblish.png)
+[[images/pyblish.PNG]]
 
 When you hit the publish button, the work file will go through a validation process to check that all settings are correct. If the box is green the check was passed, but if the box is red the check has failed.
 
 When a check has failed you may get a spanner symbol called "Repair" button, which you can click to fix the problem. Not all checks can be fixed like that though. To check what went wrong in a check, you can click the arrow next to the name of check, where you will be presented with the "Perspective" window.
 
-![](images/pyblish_perspective.png)
+[[images/pyblish_perspective.PNG]]
 
 In Perspective you can find an error message, explaining what the problem is and how to fix it. You may have to click the arrow next to the message to expand for longer messages.
 
