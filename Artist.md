@@ -84,6 +84,8 @@ When a check has failed you may get a spanner symbol called "Repair" button, whi
 
 In Perspective you can find an error message, explaining what the problem is and how to fix it. You may have to click the arrow next to the message to expand for longer messages.
 
+If you have any problems publishing please post in; https://baitstudio.slack.com/messages/support/
+
 When you have fixed a check, either by clicking the Repair button or manually fixing it, you can reset and try publishing again.
 
 When all checks are green and you are sending your work file off to render on the farm, the task in Ftrack will disappear from your Task Board.
