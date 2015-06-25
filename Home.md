@@ -9,18 +9,22 @@ You can also start manually by launching "K:\install\Startup.pyw" or making a sh
 
 You should see FTrack Connect window when running the start up file. You can close this window, as Ftrack Connect is running in the system tray.
 
-![](images/ftrack_connect.PNG)
+[[images/ftrack_connect.PNG]]
 
 If you have problems with FTrack Connect, try restarting by quiting in the system tray, and starting up again by launching "K:\install\Startup.pyw".
 
-![](images/ftrack_connect_quit.PNG)
+[[images/ftrack_connect_quit.png]]
 
 #### Ftrack
 Start by signing into FTrack online, in your browser at; https://bait.ftrackapp.com.
 
 Please obtain your login details from your supervisor, and log into FTrack.
 
-To sign into FTrack Connect, go to "My account". Use the following details for FTrack Connect;
+To sign into FTrack Connect, go to "My account".
+
+[[images/ftrack_my_account.png]]
+
+Use the following details for FTrack Connect;
 
 - Server url: https://bait.ftrackapp.com
 - Username: Copy from "My account" > "Username"
