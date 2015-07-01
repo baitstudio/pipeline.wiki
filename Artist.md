@@ -29,7 +29,7 @@ When an image sequence has been processed on the farm, the task will appear in t
 
 ###### Artist Review
 
-To review a rendered image sequence, you can click on the "DJV Viewer" action. This will prompt you for which component to view. Unless otherwise instructed, you can choose the "main" component. This will launch DJV Viewer and load in the rendered image sequence.
+To review a rendered image sequence, you can click on the "DJV Viewer" action. This will prompt you for which component to view. This will launch DJV Viewer and load in the rendered image sequence.
 
 ###### Render Failed
 
