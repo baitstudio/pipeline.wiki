@@ -7,7 +7,7 @@ Create a shortcut to "K:\install\Startup.pyw" in (C:\ProgramData\Microsoft\Windo
 
 You can also start manually by launching "K:\install\Startup.pyw" or making a shortcut to the file on your desktop.
 
-You should see FTrack Connect window when running the start up file. You can close this window, as Ftrack Connect is running in the system tray.
+You should see FTrack Connect window when running the start up file. When you close this window, Ftrack Connect still runs in the system tray.
 
 [[images/ftrack_connect.PNG]]
 

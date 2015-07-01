@@ -27,22 +27,22 @@ This column is all the tasks you are working on, and haven't send on to a superv
 
 When an image sequence has been processed on the farm, the task will appear in the "Review" column of your Task Board. The task will either have a status of "Artist Review" (orange) or "Render Failed" (red).
 
-**Artist Review**
+###### Artist Review
 
-To review a rendered image sequence, you can click on the "DJV Viewer" action. This will prompt you for which component to view. Unless otherwise instructed, you can choose the "main" component. This will launch DJV Viewer and load in the rendered image sequence.
+To review a rendered image sequence, you can click on the "DJV Viewer" action. This will prompt you for which component to view. This will launch DJV Viewer and load in the rendered image sequence.
 
-**Render Failed**
+###### Render Failed
 
 To review what failed when rendering, open Deadline Monitor and investigate by right-clicking on the job, and select "View Job Reports". If the error messages doesn't make sense to you, grab your supervisor for help.
 
 **Done**
 
-When you have reviewed you rendered frames, or just completed a task, you can drop the task into the "Done" column. This will either send the task off to a supervisor to review, in which case the task will disappear from the "Done" column, or change the status to "Completed".
+When you have reviewed your rendered frames, or just completed a task, you can drop the task into the "Done" column. This will either send the task off to a supervisor to review, in which case the task will disappear from the "Done" column, or change the status to "Completed".
 
 
 #### Launching
 To start working on a task, you will need to launch a tool like Nuke or Maya from Ftrack with an action;
-- Select a task, by double-clicking on a task card or selecting the task name.
+- Select a task, by double-clicking on a task card or selecting the task link.
 - Display available actions, by selecting the "A" button in the top-right corner.
 [[images/action_button.PNG]]
 - Launch a tool, by selecting an action.
@@ -71,7 +71,7 @@ You can find this in "File" > "Publish". You will initially get presented with t
 
 When you hit the publish button, the work file will go through a validation process to check that all settings are correct. If the box is green the check was passed, but if the box is red the check has failed.
 
-When a check has failed you may get a spanner symbol called "Repair" button, which you can click to fix the problem. Not all checks can be fixed like that though. To check what went wrong in a check, you can click the arrow next to the name of check, where you will be presented with the "Perspective" window.
+When a check has failed you may get a spanner symbol called "Repair" button, which you can click to fix the problem. Not all checks can be fixed like that though. To check what went wrong in a check, you can click the arrow next to the name of the check, where you will be presented with the "Perspective" window.
 
 [[images/pyblish_perspective.PNG]]
 
