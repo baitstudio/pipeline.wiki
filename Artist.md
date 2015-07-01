@@ -61,6 +61,25 @@ You are not obligated to version up the files. When a task comes back from a sup
 
 If you choose to version up the work file, please use "File" > "Save New Comp Version".
 
+#### Working with Assets
+To work with assets published from other tasks, you can import them through "ftrack">"ImportAsset".
+
+[[images/ftrack_import_asset.PNG]]
+
+Here you see the different assets published from other tasks. Select an asset, and either "Import All" or pick which component to import.
+
+##### Versioning Assets
+If there are any new versions of an asset, you will get a notification when you open the scene.
+
+[[images/ftrack_version_notification.PNG]]
+
+To version up or down from an imported asset, you will find version tools in the "ftrack" menu.
+
+- "Version Asset Next"; finds the next version.
+- "Version Asset Previous"; finds the previous version
+- "Version Asset Latest"; finds the latest version.
+
+All these tools work in the same way. If you have nodes selected, the tools will only operate on those nodes. If you have nothing selected, the tools will search through the entire scene and find any imported asset.
 
 #### Publishing
 When you want to publish your work, either to send off to the render farm, send to your supervisor or saving a first version, you need to use the publishing tool "Pyblish". You can read more about Pyblish at; [www.pyblish.com](http://pyblish.com/)
