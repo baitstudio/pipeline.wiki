@@ -50,16 +50,14 @@ To start working on a task, you will need to launch a tool like Nuke or Maya fro
 
 
 ##### Working on a Task
-**INFORMATION: Currently only Nuke is fully supported!**
-
 When you have launched your tool you will either open the latest work file if one exists, or the application, in this case Nuke, will open.
 
-If you don't presented with the latest work file, you will need to publish an initial first version. Please see "Publishing" for guidelines on this.
+If you aren't presented with the latest work file, you will need to publish an initial first version. Please see "Publishing" for guidelines on this.
 
 #### Versioning
 You are not obligated to version up the files. When a task comes back from a supervisor review its status will be "Pending Changes", and the work file will already be versioned up.
 
-If you choose to version up the work file, please use "File" > "Save New Comp Version".
+If you choose to version up the work file, please use "File" > "Version Up".
 
 #### Working with Assets
 To work with assets published from other tasks, you can import them through "ftrack">"ImportAsset".
