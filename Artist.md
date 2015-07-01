@@ -27,11 +27,11 @@ This column is all the tasks you are working on, and haven't send on to a superv
 
 When an image sequence has been processed on the farm, the task will appear in the "Review" column of your Task Board. The task will either have a status of "Artist Review" (orange) or "Render Failed" (red).
 
-**Artist Review**
+###### Artist Review
 
 To review a rendered image sequence, you can click on the "DJV Viewer" action. This will prompt you for which component to view. Unless otherwise instructed, you can choose the "main" component. This will launch DJV Viewer and load in the rendered image sequence.
 
-**Render Failed**
+###### Render Failed
 
 To review what failed when rendering, open Deadline Monitor and investigate by right-clicking on the job, and select "View Job Reports". If the error messages doesn't make sense to you, grab your supervisor for help.
 
