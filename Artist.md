@@ -66,6 +66,8 @@ To work with assets published from other tasks, you can import them through "ftr
 
 Here you see the different assets published from other tasks. Select an asset, and either "Import All" or pick which component to import.
 
+**INFORMATION: If an asset has lots of components, it might take a little while to update.**
+
 ##### Versioning Assets
 If there are any new versions of an asset, you will get a notification when you open the scene.
 
