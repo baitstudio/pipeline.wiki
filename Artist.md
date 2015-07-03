@@ -64,7 +64,7 @@ To work with assets published from other tasks, you can import them through "ftr
 
 [[images/ftrack_import_asset.PNG]]
 
-Here you see the different assets published from other tasks. Select an asset, and either "Import All" or pick which component to import.
+Here you see the different assets published from other tasks. Select an asset, and either "Import All" or pick which component to import. When importing scenes you'll find both the work file and the published file. Its highly recommended that you import the published file, as the work file might change and break your scene.
 
 **INFORMATION: If an asset has lots of components, it might take a little while to update.**
 
