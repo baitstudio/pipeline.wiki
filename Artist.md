@@ -73,9 +73,19 @@ If there are any new versions of an asset, you will get a notification when you 
 
 [[images/ftrack_version_notification.PNG]]
 
-To version up or down from an imported asset, you can use the Asset Manager in the ftrack menu. Please read up on the Asset Manager for usage;
+To version up or down an imported asset, you can use the Asset Manager in the ftrack menu. Please read up on the Asset Manager for usage;
 
 http://ftrack-connect-nuke.rtd.ftrack.com/en/latest/assets.html
+
+#### Requesting Changes
+If you import an asset from another task, and find that the asset needs changes made, then you can request changes. To request changes, please following these guidelines;
+
+- Find the task the asset comes from in Ftrack.
+ - If its on the same shot, you can easily find it, by selecting your task and go to "Related tasks".
+ - Try searching in Ftrack with the search button in the top-right corner.
+ - Grab a supervisor if you can't find the task.
+- Make a note on the task about the changes you want.
+- If the status is not "In Progress", please change the status to "Pending Changes".
 
 #### Publishing
 When you want to publish your work, either to send off to the render farm, send to your supervisor or saving a first version, you need to use the publishing tool "Pyblish". You can read more about Pyblish at; [www.pyblish.com](http://pyblish.com/)
