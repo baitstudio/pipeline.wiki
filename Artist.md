@@ -73,13 +73,9 @@ If there are any new versions of an asset, you will get a notification when you 
 
 [[images/ftrack_version_notification.PNG]]
 
-To version up or down from an imported asset, you will find version tools in the "ftrack" menu.
+To version up or down from an imported asset, you can use the Asset Manager in the ftrack menu. Please read up on the Asset Manager for usage;
 
-- "Version Asset Next"; finds the next version.
-- "Version Asset Previous"; finds the previous version
-- "Version Asset Latest"; finds the latest version.
-
-All these tools work in the same way. If you have nodes selected, the tools will only operate on those nodes. If you have nothing selected, the tools will search through the entire scene and find any imported asset.
+http://ftrack-connect-nuke.rtd.ftrack.com/en/latest/assets.html
 
 #### Publishing
 When you want to publish your work, either to send off to the render farm, send to your supervisor or saving a first version, you need to use the publishing tool "Pyblish". You can read more about Pyblish at; [www.pyblish.com](http://pyblish.com/)
