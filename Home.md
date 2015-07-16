@@ -1,11 +1,5 @@
-#### Install
-Install [Python 2.7.3 64-bit](https://www.python.org/ftp/python/2.7.3/python-2.7.3.amd64.msi).
-
-Add "C:\Python27" to "PATH" environment variable, and run "K:\install\test_python.py" to confirm the setup.
-
-Create a shortcut to "K:\install\Startup.pyw" in (C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup). This will make the file run when Windows Starts.
-
-You can also start manually by launching "K:\install\Startup.pyw" or making a shortcut to the file on your desktop.
+#### Login
+When you login into you profile on a machine, you shouldn't get the Ftrack Connect application open. If this doesn't happen, you can manually launch Ftrack Connect by running; "K:\production\bait-studio-setup\startup.bat"
 
 You should see FTrack Connect window when running the start up file. When you close this window, Ftrack Connect still runs in the system tray.
 
