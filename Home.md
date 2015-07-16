@@ -1,5 +1,5 @@
 #### Login
-When you login into you profile on a machine, you shouldn't get the Ftrack Connect application open. If this doesn't happen, you can manually launch Ftrack Connect by running; "K:\production\bait-studio-setup\startup.bat"
+When you login into your profile on a machine, you shouldn't get the Ftrack Connect application open. If this doesn't happen, you can manually launch Ftrack Connect by running; "K:\production\bait-studio-setup\startup.bat"
 
 You should see FTrack Connect window when running the start up file. When you close this window, Ftrack Connect still runs in the system tray.
 
