@@ -1,0 +1,8 @@
+- Project Setup
+- Hiero
+- Delivery
+- Other software support
+ - TVPaint
+ - CelAction
+ - After Effects
+- Time tracked tasks
