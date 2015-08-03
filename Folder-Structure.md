@@ -3,124 +3,69 @@
 - Naming convention for all folders and files are snake case; http://en.wikipedia.org/wiki/Snake_case
 
 - **library**
-    - **{type_name}**
+    - **{asset_category}**
         - **{asset_name}**
             - **{task_name}**
-                - {project_code}_{asset_name}.{task_name}.{version}.{ext}
+                - {asset_name}.{task_name}.{version}.{ext}
                 - **wip**
-                    - This folder contains all non-workfiles used to in the workfiles.
-                - **output**
-                    - **{output_description}**
-                        - This folder contains all output files published from the workfiles. These files are used by other task workfiles. Subfolders can be used to categorize multiple outputs, example being sequential files are always in subfolders.
-                        - This folder contains all output files that are required by other work files. This includes prerenders.
-                        - Sequence files; image sequences, cache sequences
-                            - {project_code}_{sequence_number}_{shot_number}[_{custom_description}].{asset_type_code}.{version}.####.{ext}
-                        - Single files; movies, caches
-                            - {project_code}_{sequence_number}_{shot_number}[_{custom_description}].{asset_type_code}.{version}.{ext}
+                    - This folder contains all files related to the task, and not produced by publishing.
+                - **publish**
+                    - This folder is where the published scene files go.
     - **character**
         - **ethel**
             - **modeling**
-                - eae_ethel_proxy.geo.v001.mb
+                - ethel.modeling.v001.mb
                 - **wip**
-                - **output**
-                    - **geometry**
-                        - eae_ethel_proxy.geo.v001.abc
-                        - eae_ethel_proxy.geo.v001.obj
-            - **texturing**
-                - eae_ethel_proxy.map.v001.mb
-                - **output**
-                    - **texture**
-                        - eae_ethel_proxy.map.v001.abc
-    - **environment**
-    - **prop**
-    - **fx**
-    - **setup**
+                - **publish**
     - **misc**
         - Any files that are produced internally, but not currently part of the pipeline.
-
+- **episodes**
+    - **{episode_name}**
+        - **{sequence_name}**
+            - **{shot_name}**
+                - **{task_name}**
+                    - {shot_name}.{task_name}.{version}.{ext}
+                    - **wip**
+                        - This folder contains all files related to the task, and not produced by publishing.
+                    - **publish**
+                        - This folder is where the published scene files go.
+    - **ep001**
+        - **sq001**
+            - **sq001sh001**
+                - **compositing**
+                    - sq001sh001.compositing.v001.nk
+                    - **wip**
+                    - **publish**
 - **sequences**
-    - **{sequence}**
-        - **{task_name}**
-            - This is mainly used for editing tasks, but also be used if the output of a task is specifically used on this sequence alone.
-            - {project_code}_{sequence_number}.{asset_type_code}.{version}.{ext}
-            - **output**
-        - **{project_code}_{sequence_number}_{shot_number}**
+    - **{sequence_name}**
+        - **{shot_name}**
             - **{task_name}**
-                - {project_code}_{sequence_number}_{shot_number}.{task_name}.{version}.{ext}
-                - **output**
-                    - **{output_description}**
-                        - This folder contains all output files that are required by other work files. Subfolders can be used to categorize multiple outputs, example being sequencial files are always in subfolders.
-                        - This folder contains all output files that are required by other work files. This includes prerenders.
-                        - Sequence files; image sequences, cache sequences
-                            - {project_code}_{sequence_number}_{shot_number}[_{custom_description}].{asset_type_code}.{version}.####.{ext}
-                        - Single files; movies, caches
-                            - {project_code}_{sequence_number}_{shot_number}[_{custom_description}].{asset_type_code}.{version}.{ext}
-    - **sq008**
-        - **editing**
-            - tcu_008.edit.v001.hrox
-            - tcu_008.edit.v001.proj
-            - **output**
-        - **tcu_008_140**
-            - **cg_animation**
-                - tcu_008_140.anim.v001.mb
-                - **output**
-                    - **movs**
-                        - tcu_008_140.anim.v001.mov
-                    - **images**
-                        - tcu_008_140.anim.v001.0001.png
-                    - **caches**
-                        - tcu_008_140_ethel.anim.v001.abc
-                        - tcu_008_140_ernest.anim.v001.abc
-                        - tcu_008_140_van.anim.v001.abc
-            - **layout**
-                - tcu_008_140.layout.v001.psd
-                - **output**
-                    - **foreground**
-                        - tcu_008_140_foreground.layout.v001.0001.png
-                    - **midground**
-                    - **background**
-            - **painting**
-                - tcu_008_140_ethel.paint.v001.tvp
-                - **output**
-                    - **ethel**
-                        - **paint**
-                            - **arm**
-                                - tcu_008_140_ethel_paint_arm.paint.v001.0001.png
-                        - **line**
-                            - tcu_008_140_ethel_line.paint.v001.0001.png
-                        - **matte**
+                - {shot_name}.{task_name}.{version}.{ext}
+                - **wip**
+                    - This folder contains all files related to the task, and not produced by publishing.
+                - **publish**
+                    - This folder is where the published scene files go.
+    - **sq001**
+        - **sq001sh001**
             - **compositing**
-                - tcu_008_140.comp.v001.nk
-                - **output**
-                    - **roto**
-                        - tcu_008_140_roto.comp.v001.0001.dpx
-    - **sq010-013**
-        - **editing**
-            - tcu_010-013.edit.v001.hrox
-            - tcu_010-013.edit.v001.proj
-        - **tcu_010_080**
-        - **tcu_012_170**
+                - sq001sh001.compositing.v001.nk
+                - **wip**
+                - **publish**
 - **renders**
-    - This is output folder for any final output of a shot, which usually comes from a “compositing” task.
+    - This is output folder for any final output of a task.
     - **img_sequences**
-        - **{project_code}_{sequence_number}_{shot_number}**
-            - **{project_code}_{sequence_number}_{shot_number}_{shot_version}**
-                - {project_code}_{sequence_number}_{shot_number}.{asset_type_code}.{version}.####.{ext}
-            - {project_code}_{sequence_number}_{shot_number}.audio.{version}.wav
-                - This is the audio file for the shot.
-        - **tcu_008_140**
-            - **tcu_008_140_v001**
-                - tcu_008_140.img.v001.0001.dpx
-    - **mov_previews**
-        - **{project_code}_{sequence_number}_{shot_number}**
-            - **{project_code}_{sequence_number}_{shot_number}_{shot_version}**
-                - {project_code}_{sequence_number}_{shot_number}.{asset_type_code}.{version}.{ext}
-        - **tcu_008_140**
-            - **tcu_008_140_v001**
-                - tcu_008_140.mov.v001.mov
-                - tcu_008_140.mov.v001.mp4
-- **media**
-    - This folder is for all files/asset that are not produced internally, but used in shots/library
+        - **{shot_name}**
+            - **{task_name}**
+                - **{version_name}**
+                    - **{output_name}**
+                    - {shot_name}.{task_name}.{version_name}.{frame}.{ext}
+        - **sq001sh001**
+            - **compositing**
+                - **v001**
+                    - **Write1**
+                    - sq001sh001.compositing.v001.0001.png
+- **resources**
+    - This folder is for all files/asset that are not produced internally.
     - **images**
         - **cg_textures**
         - **hdri**
@@ -137,8 +82,6 @@
     - **reference**
     - **fonts**
     - **pre-renders**
-- **resources**
-    - Useful resources that are not produced internally, and not used in shots/library
     - **design_exploration**
     - **documents**
         - **production_docs**
