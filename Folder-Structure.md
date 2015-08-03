@@ -1,0 +1,41 @@
+**{project_root}**
+- Naming example; “the_call_up_00897” or “ethel_and_ernest”
+- Naming convention for all folders and files are snake case; http://en.wikipedia.org/wiki/Snake_case
+
+- **library**
+    - **{type_name}**
+        - **{asset_name}**
+            - **{task_name}**
+                - {project_code}_{asset_name}.{task_name}.{version}.{ext}
+                - **wip**
+                    - This folder contains all non-workfiles used to in the workfiles.
+                - **output**
+                    - **{output_description}**
+                        - This folder contains all output files published from the workfiles. These files are used by other task workfiles. Subfolders can be used to categorize multiple outputs, example being sequential files are always in subfolders.
+                        - This folder contains all output files that are required by other work files. This includes prerenders.
+                        - Sequence files; image sequences, cache sequences
+                            - {project_code}_{sequence_number}_{shot_number}[_{custom_description}].{asset_type_code}.{version}.####.{ext}
+                        - Single files; movies, caches
+                            - {project_code}_{sequence_number}_{shot_number}[_{custom_description}].{asset_type_code}.{version}.{ext}
+    - **character**
+        - **ethel**
+            - **modeling**
+                - eae_ethel_proxy.geo.v001.mb
+                - **wip**
+                - **output**
+                    - **geometry**
+                        - eae_ethel_proxy.geo.v001.abc
+                        - eae_ethel_proxy.geo.v001.obj
+            - **texturing**
+                - eae_ethel_proxy.map.v001.mb
+                - **output**
+                    - **texture**
+                        - eae_ethel_proxy.map.v001.abc
+    - **environment**
+    - **prop**
+    - **fx**
+    - **setup**
+    - **misc**
+        - Any files that are produced internally, but not currently part of the pipeline.
+
+- **sequences**
