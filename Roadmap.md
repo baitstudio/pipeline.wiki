@@ -1,4 +1,4 @@
-- Project Setup
+[x] - Portable Pipeline
 - Hiero
 - Delivery
 - Other software support
