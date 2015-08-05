@@ -1,20 +1,25 @@
 **Goals**
 - Less file searching
-- unified workflow across tools
-- better project tracking
-    - time
-    - budget
-- potential of cascading publishing
-- off site work
-- industry standards
+- Shared pipeline
+    - Standardize import/publishing
+        - Potential of cascading publishing
+    - Sharing internal tools
+    - Centralize external tools
+- Easy delivery
+    - Linear workflow
+- Better project tracking
+    - Crew planning
+    - Budget/Time
+- Off site work
+    - Portable pipeline
+    - Off site publishing
+- Industry standards
     - OCIO
-    - alembic
-    - openEXR
-- shared tools
+    - Alembic
+    - OpenEXR
+- Mac/Linux
 
 **Pipeline Tools**
-- [ ] Edit
-    - Hiero
 - [x] 2D
     - ~~Nuke~~
     - TVPaint
@@ -23,9 +28,11 @@
 - [x] 3D
     - ~~Maya~~
     - Houdini
-
-**Delivery**
-- Workflow
-- Transcoding
-
-**Time tracked tasks**
+    - Cinema4D
+    - Modo
+- [ ] Edit
+    - Hiero
+    - Premiere
+- [ ] Review
+    - RV
+    - Ftrack
