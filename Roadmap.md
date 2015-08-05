@@ -3,11 +3,15 @@
 - Shared pipeline
     - Standardize import/publishing
         - Potential of cascading publishing
+    - Centralize tools
+- Cross studios communication
+    - Slack
     - Sharing internal tools
-    - Centralize external tools
+        - Documentation
 - Easy delivery
     - Linear workflow
-- Better project tracking
+- Project tracking
+    - Less spreadsheets
     - Crew planning
     - Budget/Time
 - Off site work
@@ -17,6 +21,7 @@
     - OCIO
     - Alembic
     - OpenEXR
+    - Fabric Engine?
 - Mac/Linux
 
 **Pipeline Tools**
