@@ -107,3 +107,9 @@ If you have any problems publishing please post in; https://baitstudio.slack.com
 When you have fixed a check, either by clicking the Repair button or manually fixing it, you can reset and try publishing again.
 
 When all checks are green and you are sending your work file off to render on the farm, the task in Ftrack will disappear from your Task Board.
+
+#### Tools
+Not all tools are integrated in the same way, so please read up on the tool you are using.
+
+- [CelAction](https://github.com/baitstudio/pipeline-docs/wiki/CelAction)
+- [Hiero](https://github.com/baitstudio/pipeline-docs/wiki/Hiero)
