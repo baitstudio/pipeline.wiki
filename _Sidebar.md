@@ -4,6 +4,7 @@
 
 **Tools**
 - [CelAction](https://github.com/baitstudio/pipeline-docs/wiki/CelAction)
+- [AfterEffects](https://github.com/baitstudio/pipeline-docs/wiki/AfterEffects)
 - [Hiero](https://github.com/baitstudio/pipeline-docs/wiki/Hiero)
 
 **Additional**
