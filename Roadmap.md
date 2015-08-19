@@ -28,15 +28,15 @@
 - [x] 2D
     - ~~Nuke~~
     - TVPaint
-    - CelAction
-    - After Effects
+    - ~~CelAction~~
+    - ~~After Effects~~
 - [x] 3D
     - ~~Maya~~
     - Houdini
     - Cinema4D
     - Modo
 - [ ] Edit
-    - Hiero
+    - ~~Hiero~~
     - Premiere
 - [ ] Review
     - RV
