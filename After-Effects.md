@@ -14,10 +14,12 @@ You will be presented with a security warning where you can just press "Run". A 
 
 By default you will always submit renders. If you don't want to do this, and just publish you scene into Ftrack, you can toggle the items under "render".
 
+You do not need to specify an output path for the renders in the render queue. Currently we are only support rendering to PNGs and EXRs, and if one of the items in the render queue doesn't output to either of those two formats, the validation will fail.
 
+When the validation fails, you will need to close the "Pyblish" and terminal window, make the necessary changes, then hit "Publish.jsx" again. The reset button does not work for this integration.
 
-**Saving**
+**Version Up**
 
-Saving the scene will continue to overwrite to same file, as "Auto Versioning" is turned off.
+If you want to version up the work scene, you should follow the naming convention established when opening After Effects. Incrementing the number after "v", and keeping the number padding ei. "sh010.animation.v001.aep" > "sh010.animation.v002.aep".
 
-If you want to version up the scene file, then please save the scene, exit CelAction and switch the Ftrack task to "Pending Changes". Then relaunch the task.
+You do not need to version up when receiving a scene back from "Supervisor Review", as this happens in the background.
