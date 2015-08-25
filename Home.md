@@ -5,9 +5,7 @@ You should see FTrack Connect window when running the start up file. When you cl
 
 [[images/ftrack_connect.PNG]]
 
-If you have problems with FTrack Connect, try restarting by quiting in the system tray, and starting up again by launching "K:\install\Startup.pyw".
-
-[[images/ftrack_connect_quit.png]]
+If you have problems with FTrack Connect, try restarting by running; "K:\production\bait-studio-setup\startup.bat", again.
 
 #### Ftrack
 Start by signing into FTrack online, in your browser at; https://bait.ftrackapp.com.
