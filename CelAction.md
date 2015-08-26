@@ -14,6 +14,15 @@ To publish the scene, go to "Output" > "Submit" > "Start...". You will be presen
 
 When you hit "Submit" you will be presented with security warning where you can just press "Run". A terminal and window called "Pyblish" will appear. In "Pyblish" you can see what you are publishing, which is the scene.
 
+On the first publish the "Scene Path" validator will fail. Inspecting this, by clicking the arrow, will reveal that where the expected path is supposed to be. Following theses steps to correct the failure;
+
+1. Click the repair button and the current scene will be copied and the folder will open.
+2. Open the copied scene, by taking the folder path, and open the scene in CelAction.
+3. Close down the "Pyblish" and terminal window.
+4. Publish again, by going to "Output" > "Submit" > "Start...".
+
+The "Scene Path" should now pass successfully. If it still fails, please post in https://baitstudio.slack.com/messages/support/
+
 By default you will always submit renders. If you don't want to do this, and just publish you scene into Ftrack, you can toggle the "scene" under "render".
 
 **Version Up**
