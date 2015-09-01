@@ -2,6 +2,8 @@
 
 When launching TV Paint from Ftrack, you will be presented with a "Loading extension..." window. Make sure "Force Reinstall" is toggled on, and hit "OK".
 
+Its important to close TV Paint before opening other tasks. Launching TV Paint from Ftrack without closing before hand, will result in TV Paint being setup for the previously launched task and validation will fail.
+
 **Publishing**
 
 You will have a custom panel called "Pyblish", and on the panel there is a "Publish" button. Hit "Publish" to publish.
