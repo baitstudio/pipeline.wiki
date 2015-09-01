@@ -1,0 +1,1 @@
+- on new machines, you will have to choose the "Asset Management" if the "ftrack" menu doens't appear. Go to "Asset Management" > "Preferences" > choose "ftrack" from the "Manager" list > hit "Apply"
