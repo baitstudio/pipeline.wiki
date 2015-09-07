@@ -14,7 +14,8 @@ You will be presented with a security warning where you can just press "Run". A 
 
 By default you will always submit renders. If you don't want to do this, and just publish you scene into Ftrack, you can toggle the items under "render".
 
-You do not need to specify an output path for the renders in the render queue. Currently we are only support rendering to PNGs and EXRs, and if one of the items in the render queue doesn't output to either of those two formats, the validation will fail.
+You do not need to specify an output path for the renders in the render queue. Currently we are only support rendering to PNGs, EXRs and MOVs, and if one of the items in the render queue doesn't output to either of those two formats, the validation will fail.
+You can choose between rendering locally or on the farm, by toggling the "Render Local" and "Render Farm" plugin.
 
 When the validation fails, you will need to close the "Pyblish" and terminal window, make the necessary changes, then hit "Publish.jsx" again. The reset button does not work for this integration.
 
