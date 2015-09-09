@@ -27,7 +27,7 @@
 **Pipeline Tools**
 - [x] 2D
     - ~~Nuke~~
-    - TVPaint
+    - ~~TVPaint~~
     - ~~CelAction~~
     - ~~After Effects~~
 - [x] 3D
@@ -35,7 +35,7 @@
     - Houdini
     - Cinema4D
     - Modo
-- [ ] Edit
+- [x] Edit
     - ~~Hiero~~
     - Premiere
 - [ ] Review
