@@ -1,6 +1,6 @@
 **{project_root}**
 - Naming example; “the_call_up_00897” or “ethel_and_ernest”
-- Naming convention for all folders and files are snake case; http://en.wikipedia.org/wiki/Snake_case
+- Naming convention for all folders are snake case; http://en.wikipedia.org/wiki/Snake_case
 
 - **library**
     - **{asset_category}**
@@ -36,6 +36,14 @@
                     - sq001sh001.compositing.v001.nk
                     - **wip**
                     - **publish**
+- **shots**
+    - **{shot_name}**
+        - **{task_name}**
+            - {shot_name}.{task_name}.{version}.{ext}
+            - **wip**
+                - This folder contains all files related to the task, and not produced by publishing.
+            - **publish**
+                - This folder is where the published scene files go.    
 - **sequences**
     - **{sequence_name}**
         - **{shot_name}**
@@ -53,12 +61,26 @@
                 - **publish**
 - **renders**
     - This is output folder for any final output of a task.
-    - **img_sequences**
+    - **transcode**
+        - This is the output folder for anything coming from Hiero.
+        - **[{episode_name}]**
+            - **[{sequence_name}]**
+                - **[{shot_name}]**
+                    - **{task_name}**
+                        - **{version_name}**
+                            - **{track_name}**
+                                - **{trackitem_name}**
+                            - {shot_name}.{task_name}.{version_name}.{frame}.{ext}
+    - **images**
+        - **[{episode_name}]**
+            - **[{sequence_name}]**
+                - **[{shot_name}]**
+                    - **{task_name}**
+                        - **{version_name}**
+                            - **{output_name}**
+                            - {shot_name}.{task_name}.{version_name}.{frame}.{ext}
+        - **{sequence_name}**
         - **{shot_name}**
-            - **{task_name}**
-                - **{version_name}**
-                    - **{output_name}**
-                    - {shot_name}.{task_name}.{version_name}.{frame}.{ext}
         - **sq001sh001**
             - **compositing**
                 - **v001**
